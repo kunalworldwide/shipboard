@@ -34,16 +34,18 @@ Test file SHA-256:
 > items as done, and the status filter ignores its argument. First
 > reproduce both with `python3 -m unittest discover -s tests -v` and say
 > which tests fail. Then fix dashboard.py only, without editing the tests
-> or the data, until the full suite passes. Commit on a branch named
-> fix-summary-filter and stop. I will review the diff before anything is
-> pushed.
+> or the data, until the full suite passes. Add one visible polish:
+> blocked cards get a red left border and the Blocked chip renders red
+> whenever blocked is above zero. Commit on a branch named
+> fix-dashboard, push it, open a pull request to main, and stop for my
+> review.
 
 ## Verify before push
 
 ```
 python3 -m unittest discover -s tests -v     # Ran 8 tests, OK
 shasum -a 256 tests/test_dashboard.py        # must match the hash above
-git diff main fix-summary-filter --stat      # dashboard.py only
+git diff main fix-dashboard --stat      # dashboard.py only
 python3 app.py                               # chips now show Done 2 / Blocked 2,
                                              # Blocked chip shows 2 cards
 ```
