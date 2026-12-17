@@ -1,0 +1,11 @@
+# Workspace configuration read by Kimchi when it creates a workspace
+# for a remote agent run. No secrets in this file.
+resources:
+  cpu: "500m"
+  memory: "1Gi"
+dependencies: []
+egressPolicy:
+  denyByDefault: true
+  allowed:
+    - github.com:443
+    - api.github.com:443
