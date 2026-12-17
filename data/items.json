@@ -1,0 +1,10 @@
+{
+  "release": "v2.4 · Aurora",
+  "items": [
+    {"title": "Ship reviewed patch", "status": "done", "owner": "kunal"},
+    {"title": "Update release notes", "status": "done", "owner": "kunal"},
+    {"title": "Migrate auth tokens", "status": "in_progress", "owner": "priya"},
+    {"title": "Rotate signing keys", "status": "blocked", "owner": "sam"},
+    {"title": "Roll out canary fleet", "status": "blocked", "owner": "sam"}
+  ]
+}

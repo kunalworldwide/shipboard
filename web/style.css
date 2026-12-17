@@ -1,0 +1,111 @@
+:root {
+  --bg: #0b1020;
+  --card: #151b33;
+  --line: #253055;
+  --text: #e9edff;
+  --muted: #8d96bd;
+  --green: #34d988;
+  --amber: #f6bb4e;
+  --red: #ff5f74;
+  --blue: #5a78ff;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  color: var(--text);
+  background:
+    radial-gradient(900px 500px at 85% -10%, rgba(90, 120, 255, 0.18), transparent 60%),
+    radial-gradient(700px 400px at -10% 110%, rgba(52, 217, 136, 0.10), transparent 60%),
+    var(--bg);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  min-height: 100vh;
+}
+
+.top { padding: 40px 48px 8px; }
+
+.brand {
+  color: var(--muted);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-size: 12px;
+}
+
+.top h1 { margin: 6px 0 18px; font-size: 34px; font-weight: 700; }
+
+.chips { display: flex; gap: 10px; flex-wrap: wrap; }
+
+.chip {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  padding: 8px 14px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 14px;
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.chip b { color: var(--text); font-weight: 600; }
+
+.chip.active {
+  border-color: var(--blue);
+  color: var(--text);
+  background: rgba(90, 120, 255, 0.14);
+}
+
+.chip:hover { border-color: #3a477d; }
+
+main { padding: 28px 48px 8px; }
+
+.grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 18px 18px 14px;
+  margin: 0;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25);
+}
+
+.card h3 { margin: 10px 0 6px; font-size: 17px; font-weight: 600; }
+
+.owner { margin: 0; color: var(--muted); font-size: 13px; }
+
+.pill {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+.pill-done {
+  color: var(--green);
+  background: rgba(52, 217, 136, 0.12);
+  border: 1px solid rgba(52, 217, 136, 0.35);
+}
+
+.pill-in_progress {
+  color: var(--amber);
+  background: rgba(246, 187, 78, 0.10);
+  border: 1px solid rgba(246, 187, 78, 0.35);
+}
+
+.pill-blocked {
+  color: var(--red);
+  background: rgba(255, 95, 116, 0.10);
+  border: 1px solid rgba(255, 95, 116, 0.35);
+}
+
+footer { padding: 26px 48px 40px; color: var(--muted); font-size: 12px; }
